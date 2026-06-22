@@ -1,0 +1,6 @@
+OpenWPM/__pycache__/
+OpenWPM/datadir/
+OpenWPM/datadir_custom/
+OpenWPM/datadir_testcase/
+OpenWPM/results/
+OpenWPM/results_testcase/
